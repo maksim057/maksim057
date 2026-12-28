@@ -1,8 +1,7 @@
-# Максим Буравкин
+# Maksim Buravkin
+**ML Engineer & Data Scientist**
 
-**ML-инженер и специалист по анализу данных**
-
-Превращаю числа в ответы.
+People don’t always tell their stories. Numbers always do. You just have to know how to read them.
 
 ![ ](accent.svg)
 
