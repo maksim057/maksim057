@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.ipynb_checkpoints/
+*.parquet
+*.zip
+*.gz
+*.key
+*.sqlite*
+*.db
+*.pkl
+*.joblib
+data/
+local-results/
+local-figures/
