@@ -16,4 +16,12 @@ People don’t always tell their stories. Numbers always do. You just have to kn
 | [Прометей](https://github.com/maksim057/prometheus-flood-masks) | По спутниковым снимкам отличить новые затопления от постоянных водоёмов & **Роскосмос**. |
 | [Lucas](https://github.com/maksim057/Lucas) | Внутренний сервис генерации презентаций по строгому стилю компании на открытых моделях до 32B & **VK**. |
 
-Python · pandas · NumPy · scikit-learn · CatBoost · Docker · ROS 2
+## Навыки
+
+**Машинное обучение** · PyTorch · scikit-learn · CatBoost · XGBoost · LightGBM
+
+**Анализ данных** · Python · pandas · NumPy · SciPy · statsmodels · Matplotlib
+
+**NLP и компьютерное зрение** · Hugging Face Transformers · OpenCV
+
+**Разработка** · FastAPI · SQLAlchemy · Docker · ROS 2
