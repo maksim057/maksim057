@@ -24,4 +24,4 @@ People don’t always tell their stories. Numbers always do. You just have to kn
 
 **NLP и компьютерное зрение** · Hugging Face Transformers · OpenCV
 
-**Разработка** · FastAPI · SQLAlchemy · Docker · ROS 2
+**Разработка** · FastAPI · PostgreSQL · Docker · ROS 2
